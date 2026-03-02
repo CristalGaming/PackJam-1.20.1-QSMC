@@ -1,0 +1,17 @@
+filename = 'jauml-forge-1.20.1-1.2.0.jar'
+name = 'Jauml'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1', '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2.0'
+
+[download]
+hash = 'cec5da89024f59982cadc347c006f40bca1371054a37402a60f8e47f58f26e37c94ebd23970d9d0e734067d61b1fc74a32fe0a034de5a8ceb99d01d4d4e5bf51'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ihvBalM2/versions/hlgx8n5D/jauml-forge-1.20.1-1.2.0.jar'
+
+[update.modrinth]
+mod-id = 'ihvBalM2'
+version = 'hlgx8n5D'
