@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 filename = 'gambling 2.1.jar'
 name = 'Gambling'
 side = 'server'
@@ -15,3 +16,18 @@ url = ''
 [update.curseforge]
 file-id = 5527512
 project-id = 1046394
+=======
+name = "Gambling"
+filename = "gambling 2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7a53b789a879f539f8fdda61aee3d6416a0ef82f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5527512
+project-id = 1046394
+>>>>>>> 50a5c21a0c7e7f0dedbe798a959d863b620bc23c

@@ -5,7 +5,11 @@ side = "both"
 [download]
 url = "https://cdn.modrinth.com/data/umyGl7zF/versions/g5igndAv/kubejs-forge-2001.6.5-build.16.jar"
 hash-format = "sha512"
+<<<<<<< HEAD
 hash = "612c7535d28ae0cb336f31b790770b3dcb5173d496fb74eabcb28d06e3b88e72733128060cefc4ae4147cce528a8e8c09688a36d8f9e11dbf77e93d89b743560"
+=======
+hash = "819f730d2a9d980bb246d30d67793f06f6a1608381c7ce3577cf25e70dd3d595271f8fcfbf3ae037168842f660e79e49846756bd18c79793b310ff18ab826cbd"
+>>>>>>> 50a5c21a0c7e7f0dedbe798a959d863b620bc23c
 
 [update]
 [update.modrinth]
